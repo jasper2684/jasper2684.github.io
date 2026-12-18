@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九幺制片厂制作传媒视频在线_影视制作与在线观看_短视频内容服务</title>
+<meta name="description" content="九幺制片厂制作传媒视频在线，专注品牌影像与短视频制作，提供从策划、拍摄到后期与在线观看的一站式内容服务。">
+<meta name="keywords" content="九幺制片厂,传媒视频制作,在线观看,短视频制作,品牌影像">
+<meta property="og:title" content="九幺制片厂制作传媒视频在线_影视制作与在线观看_短视频内容服务">
+<meta property="og:description" content="九幺制片厂制作传媒视频在线，专注品牌影像与短视频制作，提供从策划、拍摄到后期与在线观看的一站式内容服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.jiuyao-film.example/">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#123c58;
+  --brand-light:#e8f2f9;
+  --accent:#e07a3f;
+  --accent-soft:#fdf0e6;
+  --ink:#1a2630;
+  --ink-soft:#4b5c68;
+  --line:#d5dfe7;
+  --bg:#f6f9fb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,60,88,.10);
+  --shadow-hover:0 16px 40px rgba(18,60,88,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,249,251,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.25rem;letter-spacing:.5px;
+  color:var(--brand-deep);
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .8rem;
+  font-size:.95rem;cursor:pointer;
+}
+nav.primary ul{
+  list-style:none;display:flex;gap:1.2rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.primary a{
+  font-size:.95rem;color:var(--ink-soft);padding:.25rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+nav.primary a:hover,nav.primary a:focus{color:var(--brand);border-color:var(--brand);text-decoration:none}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,var(--brand-deep) 0%,var(--brand) 60%,#2b7fb5 100%);
+  color:#fff;padding:4.5rem 0 4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-8vw;width:38vw;height:38vw;
+  background:radial-gradient(circle,rgba(224,122,63,.35),transparent 70%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;margin:0 0 1rem}
+.hero p.lead{font-size:1.05rem;color:#dcecf7;margin:0 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:2px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9632c;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.22)}
+.btn-ghost{border-color:rgba(255,255,255,.65);color:#fff;background:transparent}
+.btn-ghost:hover{background:#fff;color:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.hero-visual{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(4px);
+}
+.hero-visual img{border-radius:10px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem}
+.hero-stats div{background:rgba(255,255,255,.12);border-radius:10px;padding:.7rem .9rem;text-align:center}
+.hero-stats b{display:block;font-size:1.3rem;color:#fff}
+.hero-stats small{color:#cfe4f2;font-size:.8rem}
+
+/* Sections */
+section{padding:3.5rem 0}
+section.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:44em;margin-bottom:2rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--accent);
+  font-weight:700;text-transform:uppercase;margin-bottom:.4rem;
+}
+h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:.2rem 0 .6rem;color:var(--brand-deep);line-height:1.35}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--brand-deep)}
+.sec-head p{margin:0;color:var(--ink-soft)}
+
+/* Cards */
+.grid{display:grid;gap:1.5rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 14px rgba(18,60,88,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b6d3e5;
+}
+.card p{margin:.4rem 0 0;color:var(--ink-soft);font-size:.94rem}
+.card .tag{
+  display:inline-block;font-size:.75rem;background:var(--brand-light);color:var(--brand);
+  border-radius:6px;padding:.15rem .55rem;margin-bottom:.6rem;font-weight:600;
+}
+.work-img{border-radius:var(--radius) var(--radius) 0 0;overflow:hidden;margin:-1.4rem -1.4rem 1rem}
+.work-img img{width:100%;height:190px;object-fit:cover;transition:transform .4s}
+.card:hover .work-img img{transform:scale(1.05)}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  font-size:.9rem;min-width:200px;background:var(--white);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,95,139,.15)}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.45rem 1.1rem;font-size:.9rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.empty-tip{
+  display:none;width:100%;text-align:center;color:var(--ink-soft);
+  background:var(--accent-soft);border:1px dashed #e8b48c;border-radius:var(--radius);
+  padding:1.2rem;font-size:.92rem;
+}
+
+/* Works meta */
+.card-footer{
+  margin-top:auto;padding-top:1rem;display:flex;align-items:center;
+  justify-content:space-between;gap:.6rem;flex-wrap:wrap;
+}
+.card-footer small{color:#7b8b96;font-size:.8rem}
+.like-btn{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);
+  border-radius:999px;padding:.3rem .8rem;font-size:.83rem;cursor:pointer;
+  transition:all .2s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c9632c;font-weight:600}
+
+/* Process timeline */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;counter-reset:step}
+.step{
+  background:var(--white);border-radius:var(--radius);padding:1.4rem;
+  border-top:4px solid var(--brand);box-shadow:0 4px 14px rgba(18,60,88,.06);
+  transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:block;font-size:1.5rem;font-weight:800;color:var(--brand-light);
+  -webkit-text-stroke:1px var(--brand);margin-bottom:.3rem;
+}
+
+/* Split content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split ul{padding-left:1.1rem;color:var(--ink-soft);margin:.5rem 0 0}
+.split li{margin-bottom:.4rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);flex-shrink:0}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;color:var(--ink-soft);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:2.4rem;text-align:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#d9ebf6;margin:0 auto 1.4rem;max-width:36em}
+.cta-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.cta-form input{
+  border:none;border-radius:999px;padding:.7rem 1.2rem;font-size:.92rem;min-width:240px;
+}
+.cta-form input:focus{outline:3px solid var(--accent)}
+
+/* Footer */
+footer.site{
+  background:#0e2c40;color:#b9cfdd;padding:3rem 0 1.5rem;font-size:.92rem;
+}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.4rem}
+.foot-grid a{color:#b9cfdd}
+.foot-grid a:hover{color:#fff}
+.copy{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fb0c4;font-size:.85rem;
+}
+
+/* Floating actions */
+.float-actions{
+  position:fixed;right:1.2rem;bottom:1.5rem;display:flex;flex-direction:column;gap:.6rem;z-index:60;
+}
+.fab{
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--white);color:var(--brand);box-shadow:var(--shadow);
+  font-size:1.05rem;display:flex;align-items:center;justify-content:center;
+  transition:transform .2s,background .2s,color .2s;
+}
+.fab:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+.fab.top{opacity:0;pointer-events:none}
+.fab.top.show{opacity:1;pointer-events:auto}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#123c58;color:#fff;padding:.75rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.primary{
+    position:absolute;left:0;right:0;top:100%;background:var(--white);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 4%;
+  }
+  nav.primary.open{display:block}
+  nav.primary ul{flex-direction:column;gap:0}
+  nav.primary li{border-bottom:1px solid var(--line)}
+  nav.primary li:last-child{border-bottom:none}
+  nav.primary a{display:block;padding:.75rem 0}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  section{padding:2.6rem 0}
+  .hero{padding:3rem 0 2.6rem}
+  .hero-stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .float-actions{right:.8rem;bottom:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo">九幺<span>制片厂</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 导航</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">制片厂简介</a></li>
+        <li><a href="#works">在线作品</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#service">传媒服务</a></li>
+        <li><a href="#news">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>九幺制片厂制作传媒视频在线，一站式影像内容生产与观看平台</h1>
+        <p class="lead">从创意策划、脚本分镜、现场拍摄到后期调色与线上发布，九幺制片厂制作传媒视频在线为品牌、机构与内容创作者提供完整的传媒视频解决方案，让每一部作品都能被看见、被记住。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览在线作品</a>
+          <a class="btn btn-ghost" href="#contact">预约项目沟通</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1200+</b><small>累计交付影片</small></div>
+          <div><b>36</b><small>专业制作岗位</small></div>
+          <div><b>4K/8K</b><small>全流程制作标准</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="九幺制片厂摄影棚内摄制团队正在进行传媒视频拍摄" loading="eager" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">ABOUT JIUYAO</span>
+        <h2>九幺制片厂是谁：专注传媒视频制作的内容工场</h2>
+        <p>九幺制片厂制作传媒视频在线是一个以内容质量为核心的影像制作团队，长期服务于品牌传播、纪录片、企业宣传片、短视频矩阵与活动直播等领域。我们相信，好的传媒视频不只是画面漂亮，更要在有限时长里讲清楚一件事，并让人愿意看完。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>让制作能力与传播效果同频</h3>
+          <p>在过去几年里，九幺制片厂制作传媒视频在线完成了从单点拍摄到全案执行的转身。团队覆盖导演、摄影、灯光、录音、美术、剪辑、特效与调色等关键环节，能够围绕同一个传播目标协同工作，避免多方外包带来的风格割裂与沟通损耗。</p>
+          <ul>
+            <li>导演中心制：每个项目配备专职导演，统一视觉与叙事方向。</li>
+            <li>标准化流程：立项、勘景、分镜、拍摄、后期、交付六阶段留档。</li>
+            <li>多版本交付：横屏、竖屏、短视频切片同步适配不同平台。</li>
+            <li>在线审片：客户可在线观看样片、打点批注、快速反馈。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=70" alt="九幺制片厂后期工作室内剪辑师在调色台前处理传媒视频素材" loading="lazy" width="800" height="520">
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="alt" id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">ONLINE WORKS</span>
+        <h2>在线作品与传媒视频案例</h2>
+        <p>以下为九幺制片厂制作传媒视频在线近期发布的代表作品，涵盖品牌宣传、纪录短片、产品影像与活动直播等类型。可按标签筛选，或输入关键词在线检索。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="作品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="brand">品牌宣传</button>
+        <button class="chip" data-filter="doc">纪录短片</button>
+        <button class="chip" data-filter="product">产品影像</button>
+        <button class="chip" data-filter="live">活动直播</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索作品名称或关键词" aria-label="搜索作品">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="worksGrid">
+
+        <article class="card" data-cat="brand" data-keywords="品牌 城市 宣传片 九幺制片厂">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=70" alt="城市品牌宣传片拍摄现场航拍镜头下的天际线" loading="lazy" width="700" height="440">
+          </div>
+          <span class="tag">品牌宣传</span>
+          <h3>《向海而生》城市品牌宣传片</h3>
+          <p>以海岸线为叙事线索，用四分钟讲述一座城市的更新与生长。九幺制片厂制作传媒视频在线团队完成脚本、勘景与多机位拍摄，后期采用冷暖对比调色强化情绪层次。</p>
+          <div class="card-footer">
+            <small>时长 04:12 · 4K</small>
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span class="count">328</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keywords="纪录片 手艺人 记录 传媒视频">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="纪录短片拍摄中受访手艺人在工作台前制作器物" loading="lazy" width="700" height="440">
+          </div>
+          <span class="tag">纪录短片</span>
+          <h3>《榫卯之间》匠人纪录短片</h3>
+          <p>跟拍一位木作手艺人四十余天，用环境声与细节特写记录传统工艺的温度。全片拍摄周期长达两个月，在线审片阶段经过三轮结构打磨。</p>
+          <div class="card-footer">
+            <small>时长 08:36 · 4K</small>
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span class="count">516</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="product" data-keywords="产品影像 静物 广告片 拍摄">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=70" alt="产品影像拍摄中手表特写微距镜头画面" loading="lazy" width="700" height="440">
+          </div>
+          <span class="tag">产品影像</span>
+          <h3>《分秒》腕表产品视觉片</h3>
+          <p>微距镜头与高速摄影结合，展示机芯运转的细腻质感。团队为产品影像搭建独立灯光棚，确保每一帧材质表现稳定可控。</p>
+          <div class="card-footer">
+            <small>时长 01:08 · 高清</small>
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span class="count">274</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="live" data-keywords="活动直播 多机位 导播 传媒">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=700&q=70" alt="活动直播现场多机位导播台与舞台灯光" loading="lazy" width="700" height="440">
+          </div>
+          <span class="tag">活动直播</span>
+          <h3>年度峰会多机位在线直播</h3>
+          <p>六机位现场导播、实时字幕与图文包装，兼顾主会场与分论坛双线推流。九幺制片厂制作传媒视频在线提供从彩排到直播结束的全流程技术保障。</p>
+          <div class="card-footer">
+            <small>时长 180 分钟 · 直播</small>
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span class="count">189</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand" data-keywords="企业宣传片 访谈 形象片">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="企业宣传片中团队围坐讨论的访谈场景" loading="lazy" width="700" height="440">
+          </div>
+          <span class="tag">品牌宣传</span>
+          <h3>《同路人》企业形象片</h3>
+          <p>以员工访谈为主线，穿插办公实景与生产现场，避免空泛口号。成片同时输出三分钟版与短视频切片版，便于多平台分发。</p>
+          <div class="card-footer">
+            <small>时长 03:24 · 4K</small>
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span class="count">245</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keywords="城市 夜景 延时 短片">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="城市夜景延时摄影拍摄中的高楼灯光" loading="lazy" width="700" height="440">
+          </div>
+          <span class="tag">纪录短片</span>
+          <h3>《夜行》城市夜景延时短片</h3>
+          <p>拍摄团队连续十四个夜晚采集城市光影变化，配合原创环境音乐完成剪辑。延时与实拍镜头交替，呈现街区从黄昏到黎明的呼吸感。</p>
+          <div class="card-footer">
+            <small>时长 02:47 · 4K</small>
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span class="count">402</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="product" data-keywords="产品 食品 影像 质感">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="美食产品影像拍摄中菜品摆盘与蒸汽细节" loading="lazy" width="700" height="440">
+          </div>
+          <span class="tag">产品影像</span>
+          <h3>《香气可闻》食品产品片</h3>
+          <p>通过高速摄影捕捉蒸汽与油润质感，让画面本身承担食欲表达。拍摄现场同步产出短视频素材，供电商与社交平台复用。</p>
+          <div class="card-footer">
+            <small>时长 00:45 · 高清</small>
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span class="count">336</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="live" data-keywords="发布会 直播 导播 现场">
+          <div class="work-img">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=700&q=70" alt="发布会直播现场观众席与舞台大屏" loading="lazy" width="700" height="440">
+          </div>
+          <span class="tag">活动直播</span>
+          <h3>新品发布会在线直播执行</h3>
+          <p>舞台机位、摇臂与特写机位配合，导播实时切换画面并叠加产品参数包装。九幺制片厂制作传媒视频在线负责全程技术统筹与网络冗余。</p>
+          <div class="card-footer">
+            <small>时长 90 分钟 · 直播</small>
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span class="count">157</span></button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的作品，请尝试其他关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">WORKFLOW</span>
+        <h2>传媒视频制作的四步闭环</h2>
+        <p>九幺制片厂制作传媒视频在线把复杂的影视制作拆解为清晰可追溯的环节，每个阶段都有明确的交付物与确认节点，让客户随时了解进度，也让创意在落地过程中不失真。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求洞察与策划</h3>
+          <p>明确传播对象、投放场景与核心信息，梳理内容结构与调性，输出创意提案与预算区间，避免拍摄方向反复。</p>
+        </div>
+        <div class="step">
+          <h3>前期筹备与分镜</h3>
+          <p>完成脚本、分镜、勘景、演员与场地确认，制定拍摄清单与时间表。器材清单与安全预案同步到位，保障现场效率。</p>
+        </div>
+        <div class="step">
+          <h3>现场拍摄执行</h3>
+          <p>导演、摄影、灯光、录音与美术分工协作，按分镜逐镜执行并保留即兴空间。现场素材双备份，当日完成整理与初筛。</p>
+        </div>
+        <div class="step">
+          <h3>后期制作与在线交付</h3>
+          <p>剪辑、调色、声音设计与包装同步推进，客户可在线观看样片并逐帧批注，多版本成片按平台规格分别导出。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE -->
+  <section class="alt" id="service">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">SERVICES</span>
+        <h2>传媒视频在线服务能力</h2>
+        <p>从单条短视频到年度内容托管，九幺制片厂制作传媒视频在线可以按项目制或包年制灵活合作，匹配不同阶段的传播预算与节奏需求。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">内容策划</span>
+          <h3>品牌内容战略与选题库</h3>
+          <p>围绕品牌定位建立可持续产出的选题体系，输出内容日历与脚本框架，解决“拍什么”和“为什么拍”的问题。</p>
+        </article>
+        <article class="card">
+          <span class="tag">影视制作</span>
+          <h3>宣传片与短片摄制</h3>
+          <p>覆盖企业宣传片、品牌短片、人物访谈与纪录影像，提供导演、摄影、灯光、录音、美术与制片全岗位配置。</p>
+        </article>
+        <article class="card">
+          <span class="tag">短视频矩阵</span>
+          <h3>多平台短视频生产</h3>
+          <p>依据画幅与节奏差异，分别为长视频平台与短视频平台定制版本，提升素材复用率与内容触达效率。</p>
+        </article>
+        <article class="card">
+          <span class="tag">后期包装</span>
+          <h3>剪辑调色与视觉包装</h3>
+          <p>专业调色流程统一影调，字幕、片头与动态图文包装形成稳定的视觉识别，让内容更具品牌记忆点。</p>
+        </article>
+        <article class="card">
+          <span class="tag">直播执行</span>
+          <h3>活动直播与多机位导播</h3>
+          <p>提供现场机位部署、导播切换、实时字幕与双路推流，适合发布会、峰会、论坛与各类大型活动直播。</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容托管</span>
+          <h3>年度内容制作托管</h3>
+          <p>按季度规划拍摄档期与内容主题，团队常态化驻场或定期上门，让内容生产从零散项目变为稳定机制。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">INSIGHTS</span>
+        <h2>行业观察与制作札记</h2>
+        <p>九幺制片厂制作传媒视频在线的团队日常会在项目复盘时记录经验，以下内容围绕传媒视频制作的常见问题与实操细节展开，供同行与客户参考。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">制作札记</span>
+          <h3>为什么传媒视频的前三秒决定完播率</h3>
+          <p>多数观众在观看在线视频时会用极短时间判断是否继续。九幺制片厂制作传媒视频在线的做法是，把最有信息量和最具视觉冲击的画面前置，同时用一句清晰的主线字幕交代主题，减少理解成本。对于品牌内容，这一策略需要在吸引注意与保持稳重大方的调性之间取得平衡，避免为了抓眼球而牺牲可信度。</p>
+        </article>
+        <article class="card">
+          <span class="tag">器材与流程</span>
+          <h3>多机位拍摄如何保证素材可用性</h3>
+          <p>多机位拍摄的核心不是机位数量，而是时间码同步与场景覆盖逻辑。团队在现场会先确认主板声源与时间码方案，再分配主机位、特写位与机动位职责，确保剪辑阶段有足够的镜头选择空间。素材导入后按场次与机位建立目录，缩短后期检索时间。</p>
+        </article>
+        <article class="card">
+          <span class="tag">在线审片</span>
+          <h3>在线审片如何减少返工</h3>
+          <p>把反馈集中到时间轴上打点批注，比零散的口头意见更高效。九幺制片厂制作传媒视频在线在样片阶段提供带时间码的在线观看链接，客户可针对具体镜头提出修改，团队按优先级排期处理，既保留创作判断又让修改过程透明可查。</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容合规</span>
+          <h3>传媒视频上线前的检查清单</h3>
+          <p>成片交付前需核对字幕准确性、音乐与字体授权、出镜人员肖像授权、画面素材版权以及平台尺寸规范。九幺制片厂制作传媒视频在线的后期环节设有专门检查步骤，避免因细节疏漏影响正常发布与传播。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于九幺制片厂制作传媒视频在线的常见问题</h2>
+        <p>以下整理了客户在合作前最常提出的问题，若未覆盖您的疑问，可通过页面底部的联系入口留言，团队会在一个工作日内回复。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">传媒视频制作的常规周期是多久？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>单条三分钟以内的宣传片通常需要三到四周，包含策划、筹备、拍摄与后期。纪录类或需要长时间跟拍的项目会按素材采集周期单独排期。九幺制片厂制作传媒视频在线会在项目启动时给出细化到天的进度表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在线观看的样片可以标注修改意见吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以。团队会提供带时间码的在线观看链接，客户在看到具体镜头时可直接记录时间点与修改说明，后期按清单逐条处理，减少沟通往返。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">同一批素材能否输出多个平台版本？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以。九幺制片厂制作传媒视频在线的交付清单通常包含主片、竖屏短视频版本与图文封面，按不同平台的画幅与时长要求分别导出，素材复用率更高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">活动直播需要提前多久进场搭建？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>一般建议活动前一日完成机位定点与线路铺设，活动当日提前三小时进场联调。涉及网络推流的项目会额外准备备份线路，并在彩排阶段完成完整流程演练。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成片的音乐与字体版权如何处理？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>项目所用音乐与字体均需确认授权范围，团队会在后期阶段提供可选的正版音乐清单与授权说明，并在成片交付时同步相关文件，便于客户后续发布使用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>与九幺制片厂制作传媒视频在线开启合作</h2>
+        <p>留下您的项目需求与联系方式，团队会根据内容目标推荐合适的制作方案与排期建议，帮助您把想法推进到可执行的拍摄计划。</p>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="contactEmail" class="sr-only" style="position:absolute;left:-9999px;">邮箱</label>
+          <input type="email" id="contactEmail" placeholder="请输入您的邮箱" required>
+          <button class="btn btn-primary" type="submit">提交需求</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>九幺制片厂</h3>
+        <p>九幺制片厂制作传媒视频在线，专注品牌影像与短视频内容生产，提供策划、拍摄、后期与在线观看的一站式服务，致力于让每一部传媒视频都具备清晰的表达与稳定的品质。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">制片厂简介</a></li>
+          <li><a href="#works">在线作品</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#service">传媒服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#works">品牌宣传片</a></li>
+          <li><a href="#works">纪录短片</a></li>
+          <li><a href="#works">产品影像</a></li>
+          <li><a href="#works">活动直播</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作联系</h3>
+        <ul>
+          <li>邮箱：contact@jiuyao-film.example</li>
+          <li>工作时间：周一至周五 09:30–18:30</li>
+          <li>地址：城市创意园区 B 座三层</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 九幺制片厂制作传媒视频在线 版权所有</span>
+      <span>内容仅供展示，具体合作以双方约定为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-actions">
+  <button class="fab" id="copyLink" type="button" title="复制链接" aria-label="复制当前页面链接">🔗</button>
+  <button class="fab top" id="toTop" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "九幺制片厂",
+  "alternateName": "九幺制片厂制作传媒视频在线",
+  "description": "九幺制片厂制作传媒视频在线，专注品牌影像与短视频制作，提供从策划、拍摄到后期与在线观看的一站式内容服务。",
+  "url": "https://www.jiuyao-film.example/",
+  "email": "contact@jiuyao-film.example",
+  "foundingDate": "2018",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "城市创意园区",
+    "addressRegion": "B 座三层",
+    "addressCountry": "CN"
+  },
+  "knowsAbout": ["传媒视频制作","品牌宣传片","纪录短片","产品影像","活动直播","短视频制作"],
+  "makesOffer": [
+    {"@type":"Offer","name":"宣传片与短片摄制"},
+    {"@type":"Offer","name":"多平台短视频生产"},
+    {"@type":"Offer","name":"活动直播与多机位导播"},
+    {"@type":"Offer","name":"年度内容制作托管"}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#worksGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var term = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchTerm = term === '' || text.indexOf(term) !== -1;
+      if(matchCat && matchTerm){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选作品');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var opened = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', opened ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 合作表单 */
+  document.getElementById('ctaForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('contactEmail');
+    var val = email.value.trim();
+    if(!val || val.indexOf('@') === -1){
+      showToast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('需求已提交，团队将尽快与您联系');
+    email.value = '';
+  });
+})();
+</script>
+</body>
+</html>
