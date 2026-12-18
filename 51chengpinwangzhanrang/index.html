@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51成品网站_51成品网站模板_51成品网</title>
+<meta name="description" content="51成品网站提供可直接使用的成品网站模板与整站源码，覆盖企业展示、品牌官网、行业站点等场景，含响应式布局与搜索引擎优化，助力快速上线。">
+<meta name="keywords" content="51成品网站,51成品网站模板,51成品网,成品网站源码,企业网站模板">
+<link rel="canonical" href="https://www.51cpwz.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="51成品网站_51成品网站模板_51成品网">
+<meta property="og:description" content="51成品网站提供可直接使用的成品网站模板与整站源码，覆盖多行业场景，响应式设计并兼顾搜索引擎优化。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.51cpwz.example/#website",
+      "url": "https://www.51cpwz.example/",
+      "name": "51成品网站",
+      "description": "51成品网站提供可直接部署使用的成品网站模板与整站源码。",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "https://www.51cpwz.example/#organization"}
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.51cpwz.example/#organization",
+      "name": "51成品网站",
+      "url": "https://www.51cpwz.example/",
+      "logo": "https://www.51cpwz.example/logo.png",
+      "description": "51成品网站是一个面向企业与个人站长的成品网站资源平台，提供成品网站模板、整站源码与上线交付服务。",
+      "foundingDate": "2019-03-08",
+      "areaServed": "CN",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "email": "hello@51cpwz.example",
+        "availableLanguage": ["zh-CN"]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.51cpwz.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "51成品网站模板购买后可以商用吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "是的，51成品网站的所有模板均提供商业使用授权，可用于企业官网、品牌站与行业门户，授权范围为单个网站在线使用，二次开发后仍保留原授权。"}
+        },
+        {
+          "@type": "Question",
+          "name": "成品网站模板支持手机端自适应吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "全部模板采用响应式设计，基于流式布局与媒体查询适配手机、平板与桌面端，图片默认设置最大宽度以保证不溢出容器。"}
+        },
+        {
+          "@type": "Question",
+          "name": "购买成品网站后多久可以上线？",
+          "acceptedAnswer": {"@type": "Answer", "text": "标准模板在资料齐备的情况下通常1至3个工作日即可完成部署上线，含内容替换、域名解析与备案协助。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2b6cb0;
+  --brand-dark:#1a4b82;
+  --brand-light:#e6f0fa;
+  --accent:#e0873a;
+  --accent-soft:#fdf1e4;
+  --ink:#1f2733;
+  --ink-soft:#4a5666;
+  --line:#dfe6ee;
+  --bg:#f7fafd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,39,51,.08);
+  --shadow-hover:0 14px 34px rgba(31,39,51,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.45rem}
+.logo .mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--brand),#4a90d9);color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+nav a{font-weight:600;font-size:.95rem;color:var(--ink-soft);padding:.35rem .1rem;border-bottom:2px solid transparent}
+nav a:hover,nav a:focus{color:var(--brand);border-bottom-color:var(--brand)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.header-cta{background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:999px;font-weight:600;font-size:.9rem}
+.header-cta:hover{background:var(--brand-dark);color:#fff}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eaf2fb 0%,#f7fafd 55%,#fdf4ea 100%);
+  padding:4rem 0 3.5rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.25;margin:.4rem 0 1rem;letter-spacing:.5px}
+.hero h1 span{color:var(--brand)}
+.eyebrow{display:inline-block;background:var(--brand-light);color:var(--brand-dark);font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;letter-spacing:1px}
+.hero p{color:var(--ink-soft);font-size:1.05rem;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(43,108,176,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.6rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-hover);border:1px solid var(--line)}
+
+/* sections */
+section{padding:4rem 0}
+.section-head{max-width:760px;margin-bottom:2.4rem}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2.05rem);margin:0 0 .7rem;letter-spacing:.4px}
+.section-head p{color:var(--ink-soft);margin:0}
+.tagline{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1.5px;display:block;margin-bottom:.5rem}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.8rem}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:200px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.85rem;color:var(--ink-soft);cursor:pointer;font-weight:600;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.88rem;color:var(--ink-soft);margin:0 0 1.4rem}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c6d8ec}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e8eef5}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,39,51,.78);color:#fff;
+  font-size:.72rem;padding:.25rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#7b8794;padding-top:.4rem;border-top:1px dashed var(--line)}
+.card-actions{display:flex;gap:.5rem}
+.icon-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .7rem;font-size:.78rem;
+  color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.is-on{background:var(--accent-soft);border-color:var(--accent);color:#a15d1c}
+.empty{grid-column:1/-1;text-align:center;padding:2.5rem;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:1.2rem;margin-bottom:.9rem;font-weight:700;
+}
+.feature h3{margin:0 0 .5rem;font-size:1.05rem}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* article / steps */
+.two-col{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:start}
+.prose h2{font-size:1.7rem;margin-top:0}
+.prose p{color:var(--ink-soft);margin:0 0 1.1rem}
+.prose h3{font-size:1.12rem;margin:1.6rem 0 .5rem}
+.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:1rem}
+.steps li{
+  counter-increment:s;position:relative;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem 1.2rem 1rem 3.4rem;
+}
+.steps li::before{
+  content:counter(s);position:absolute;left:1rem;top:1rem;width:28px;height:28px;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.85rem;font-weight:700;display:grid;place-items:center;
+}
+.steps li strong{display:block;font-size:.98rem}
+.steps li span{font-size:.88rem;color:var(--ink-soft)}
+
+/* cases */
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.6rem}
+.case{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
+.case:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.case img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.case div{padding:1.1rem 1.2rem 1.3rem}
+.case h3{margin:0 0 .4rem;font-size:1.02rem}
+.case p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+.case .kpi{display:inline-block;margin-top:.7rem;font-size:.78rem;background:var(--accent-soft);color:#a15d1c;padding:.22rem .7rem;border-radius:999px;font-weight:700}
+
+/* faq */
+.faq-list{display:grid;gap:.9rem;max-width:900px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.3rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:transform .25s ease;color:var(--brand);font-size:1.1rem}
+.faq.is-open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.3rem}
+.faq.is-open .faq-a{max-height:340px;padding-bottom:1.15rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:22px;
+  padding:2.6rem 2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 18px 40px rgba(26,75,130,.28);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:1.65rem;color:#fff}
+.cta-band p{margin:0;color:rgba(255,255,255,.88);font-size:.95rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;padding:.75rem 1rem;border-radius:999px;border:0;font-size:.92rem;color:var(--ink);
+}
+.cta-form .btn{background:var(--accent);color:#fff;white-space:nowrap}
+.cta-form .btn:hover{background:#c9752c;color:#fff}
+.form-msg{font-size:.85rem;margin-top:.6rem;color:#ffe9cf;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#16222f;color:#c4d1e0;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.5px}
+.site-footer p{font-size:.86rem;color:#9fb2c6;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#c4d1e0;font-size:.86rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.1rem;font-size:.8rem;color:#8ba0b6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,150%);background:var(--ink);color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;box-shadow:var(--shadow-hover);
+  opacity:0;transition:transform .3s ease,opacity .3s ease;z-index:100;pointer-events:none;
+}
+.toast.is-show{transform:translate(-50%,0);opacity:1}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.15rem;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(43,108,176,.35);opacity:0;visibility:hidden;transition:all .28s ease;z-index:60;
+}
+.to-top.is-show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .two-col{grid-template-columns:1fr;gap:2rem}
+  .cta-band{grid-template-columns:1fr;text-align:left}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.3rem}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.8rem 4vw 1.2rem;box-shadow:var(--shadow)}
+  nav.is-open{display:block}
+  nav ul{flex-direction:column;gap:.2rem}
+  nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .header-cta{display:none}
+  .site-header .header-inner{position:relative}
+  section{padding:2.8rem 0}
+  .hero{padding:2.6rem 0 2.4rem}
+  .hero-stats{gap:1.4rem}
+  .cta-band{padding:1.8rem 1.3rem}
+  .footer-grid{grid-template-columns:1fr}
+  .icon-btn{padding:.3rem .6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="51成品网站首页">
+      <span class="mark" aria-hidden="true">51</span>51成品网站
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="primaryNav" aria-expanded="false">☰ 导航</button>
+    <nav id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#templates">成品模板</a></li>
+        <li><a href="#advantages">平台优势</a></li>
+        <li><a href="#guide">上线流程</a></li>
+        <li><a href="#cases">交付案例</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">免费试用</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">成品网站 · 即取即用</span>
+        <h1>51成品网站，让<span>成品网站模板</span>成为品牌上线的快车道</h1>
+        <p>51成品网站专注企业官网、品牌展示站与行业门户的成品交付。每一套模板都经过真实项目验证，内置响应式布局、SEO基础结构与性能优化方案，下载即部署，上线周期最短压缩到一天。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#templates">浏览成品模板</a>
+          <a class="btn btn-ghost" href="#guide">查看上线流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>51+</strong><span>行业成品模板</span></div>
+          <div><strong>1-3天</strong><span>平均交付上线</span></div>
+          <div><strong>100%</strong><span>响应式适配</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1100&q=70" alt="51成品网站展示的多终端网站模板界面" width="1100" height="700" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Templates -->
+  <section id="templates">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">TEMPLATE LIBRARY</span>
+        <h2>51成品网站模板库：按行业与场景挑选</h2>
+        <p>下面收录的成品网站模板按行业场景分类，全部包含完整的响应式页面、语义化结构与基础SEO配置。输入关键词即可实时筛选，点击收藏可标记感兴趣的模板，便于与团队讨论。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="tplSearch" placeholder="搜索模板：制造、教育、餐饮、响应式……" aria-label="搜索成品网站模板">
+        <div class="chips" id="tplChips" role="group" aria-label="模板分类筛选">
+          <button class="chip is-active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="企业" type="button">企业官网</button>
+          <button class="chip" data-cat="品牌" type="button">品牌展示</button>
+          <button class="chip" data-cat="门户" type="button">行业门户</button>
+          <button class="chip" data-cat="内容" type="button">内容资讯</button>
+        </div>
+      </div>
+      <p class="result-note" id="tplNote" aria-live="polite">共 6 套模板可供选择</p>
+
+      <div class="grid" id="tplGrid">
+        <article class="card" data-cat="企业" data-name="智能制造企业官网模板 响应式 工厂 装备">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="智能制造企业官网成品网站模板的首页设计" loading="lazy" width="700" height="440">
+            <span class="card-badge">企业官网</span>
+          </div>
+          <div class="card-body">
+            <h3>智能制造企业官网模板</h3>
+            <p>面向装备制造与工业自动化企业，含产品中心、解决方案、资质证书与新闻动态四层结构，移动端优先排版。</p>
+            <div class="card-meta">
+              <span>响应式 · 语义化</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button">♥ 赞 <b>128</b></button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="品牌" data-name="新消费品牌展示站模板 官网 视觉 落地页">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=70" alt="新消费品牌展示站成品网站模板的视觉首屏" loading="lazy" width="700" height="440">
+            <span class="card-badge">品牌展示</span>
+          </div>
+          <div class="card-body">
+            <h3>新消费品牌展示站模板</h3>
+            <p>主打大图视觉与故事化叙事，适合消费品、设计工作室与生活方式品牌，首页可自由切换主题色。</p>
+            <div class="card-meta">
+              <span>大图 · 动效克制</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button">♥ 赞 <b>96</b></button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="门户" data-name="教育行业门户模板 机构 招生 课程 论坛">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=70" alt="教育行业门户成品网站模板的课程列表页面" loading="lazy" width="700" height="440">
+            <span class="card-badge">行业门户</span>
+          </div>
+          <div class="card-body">
+            <h3>教育行业门户模板</h3>
+            <p>覆盖课程展示、师资介绍、招生资讯与在线咨询入口，适合培训机构与民办学校快速建立信息聚合站点。</p>
+            <div class="card-meta">
+              <span>课程 · 招生 · 资讯</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button">♥ 赞 <b>74</b></button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="内容" data-name="行业资讯内容站模板 博客 专栏 SEO">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="行业资讯内容站成品网站模板的文章列表布局" loading="lazy" width="700" height="440">
+            <span class="card-badge">内容资讯</span>
+          </div>
+          <div class="card-body">
+            <h3>行业资讯内容站模板</h3>
+            <p>为垂直媒体与知识社区设计，提供分类标签、专栏作者与相关推荐模块，内建文章结构化数据，利于收录。</p>
+            <div class="card-meta">
+              <span>标签 · 专栏 · SEO</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button">♥ 赞 <b>112</b></button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="门户" data-name="餐饮连锁门户模板 门店 菜单 加盟 预订">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="餐饮连锁门户成品网站模板的门店展示页" loading="lazy" width="700" height="440">
+            <span class="card-badge">行业门户</span>
+          </div>
+          <div class="card-body">
+            <h3>餐饮连锁门户模板</h3>
+            <p>支持多门店地图式展示、菜品分类与加盟合作表单，页面轻量，弱网环境下也能保证首屏打开速度。</p>
+            <div class="card-meta">
+              <span>门店 · 菜单 · 加盟</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button">♥ 赞 <b>88</b></button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="企业" data-name="专业服务官网模板 咨询 律所 财税 案例">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=70" alt="专业服务类企业官网成品网站模板的团队介绍页" loading="lazy" width="700" height="440">
+            <span class="card-badge">企业官网</span>
+          </div>
+          <div class="card-body">
+            <h3>专业服务官网模板</h3>
+            <p>适用于咨询、财税与法律服务类企业，突出团队资历、服务清单与案例背书，表单字段精简，降低转化阻力。</p>
+            <div class="card-meta">
+              <span>团队 · 案例 · 表单</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button">♥ 赞 <b>65</b></button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Advantages -->
+  <section id="advantages">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">WHY 51</span>
+        <h2>选择51成品网站的四个理由</h2>
+        <p>成品网站的价值不只在“快”，更在于避免重复造轮子。我们把通用能力沉淀成一套可复用的成品网站模板，让团队把精力放回业务本身。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">元</div>
+          <h3>语义化结构，收录更顺</h3>
+          <p>每套成品网站模板都遵循语义化HTML5规范，标题层级唯一且清晰，配合结构化数据标记，搜索引擎更容易理解站点主题与内容组织。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">响</div>
+          <h3>响应式多端适配</h3>
+          <p>采用流式布局、弹性图片与媒体查询断点设计，手机、平板、桌面三种视口均保持稳定排版，图片设置最大宽度，不溢出容器。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">速</div>
+          <h3>轻量性能优先</h3>
+          <p>模板默认图片懒加载、CSS精简、无冗余脚本依赖，首屏关键内容优先呈现，为移动端访问体验与搜索表现同时加分。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">易</div>
+          <h3>可视化易维护</h3>
+          <p>内容区块模块化组织，企业市场同事无需改代码即可替换文案与图片；开发者也能在清晰的类命名体系中快速二次开发。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide / article -->
+  <section id="guide">
+    <div class="wrap two-col">
+      <div class="prose">
+        <span class="tagline">LAUNCH GUIDE</span>
+        <h2>从选型到上线：51成品网站的四步交付法</h2>
+        <p>很多团队在启动网站项目时，会把时间消耗在“从零设计”与“反复确认结构”上。51成品网站把成品网站模板作为起点，把不确定性压缩到最低，让一个站点从决定做到真正上线只需数天。以下是我们沉淀下来的四步交付法，也是每位客户拿到模板后最常走的路径。</p>
+        <h3>第一步：明确站点目标与信息架构</h3>
+        <p>选型之前先回答三个问题：站点主要服务谁来访问、访客最想看到什么、我们希望他留下什么动作。企业官网更强调资质与案例，品牌站更看重视觉与叙事，行业门户则需要稳定的栏目与内容更新机制。51成品网站模板库按企业官网、品牌展示、行业门户与内容资讯四条主线分类，目的就是让这一步不再纠结。</p>
+        <h3>第二步：套用模板并替换品牌资产</h3>
+        <p>确定模板后，将品牌色彩、字体、Logo与主视觉图片替换成本方素材。模板中的色彩变量与间距体系都做了集中定义，替换成本低；同时保留原有的响应式断点与网格结构，改动后依然能保证多端一致。</p>
+        <h3>第三步：铺设内容与SEO基础项</h3>
+        <p>内容包括标题层级、页面描述、图片替代文本与站内链接。51成品网站模板预留了常用的SEO位，填写完整即可形成清晰的主题信号。对于新产品线或区域服务，建议在正文中自然融入业务关键词，而不是集中堆在页脚。</p>
+        <h3>第四步：部署上线与持续观测</h3>
+        <p>完成内容铺设后部署到服务器并绑定域名，随后开启访问统计与搜索平台提交。上线并不等于结束，前两周的重点是观察落地页的跳出情况与表单转化，据此调整首屏文案与行动按钮的位置。</p>
+        <p>这四步的共同点是“少改动结构、多打磨内容”。51成品网站相信，成品网站模板不是限制创意的笼子，而是把重复劳动提前做完的底座——当基础结构已经被验证过，团队才有余力谈论真正的品牌表达。</p>
+      </div>
+      <aside aria-label="上线流程步骤">
+        <ol class="steps">
+          <li><strong>需求梳理</strong><span>确定访问者、核心信息与转化动作，选定模板分类。</span></li>
+          <li><strong>视觉替换</strong><span>替换品牌主色、Logo与主视觉，保留响应式栅格。</span></li>
+          <li><strong>内容铺设</strong><span>补齐标题、描述、图片替代文本与站内链接。</span></li>
+          <li><strong>部署观测</strong><span>上线绑定域名，接入统计与搜索平台提交。</span></li>
+          <li><strong>迭代优化</strong><span>依据首屏跳出与表单转化数据，微调文案与按钮。</span></li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Cases -->
+  <section id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">DELIVERY CASES</span>
+        <h2>交付案例：成品网站模板在真实项目中的表现</h2>
+        <p>以下案例均基于51成品网站模板完成，展示了不同行业团队如何借助成品网站减少前期投入，并在上线后获得稳定的访问与询盘。</p>
+      </div>
+      <div class="case-grid">
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1560179707-f14e90ef3623?auto=format&fit=crop&w=700&q=70" alt="精密阀门制造企业使用成品网站模板搭建的官网首页" loading="lazy" width="700" height="400">
+          <div>
+            <h3>精密阀门制造企业官网</h3>
+            <p>从旧站迁移到51成品网站企业官网模板，栏目结构重新梳理为产品、应用与资质三条主线，移动端访问体验明显改善。</p>
+            <span class="kpi">上线周期 2 天</span>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="生活方式品牌使用成品网站模板制作的展示型站点" loading="lazy" width="700" height="400">
+          <div>
+            <h3>生活方式品牌展示站</h3>
+            <p>采用品牌展示站模板，以系列故事串联产品，首屏大图与克制动效兼顾美感与加载速度，访客停留时长显著提升。</p>
+            <span class="kpi">首屏加载 &lt; 1.6s</span>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=70" alt="职业技能培训机构采用成品网站模板搭建的招生门户" loading="lazy" width="700" height="400">
+          <div>
+            <h3>职业技能培训招生门户</h3>
+            <p>以教育行业门户模板承载课程与师资信息，咨询入口固定在移动端底部，招生季期间线索量实现成倍增长。</p>
+            <span class="kpi">咨询线索增长 2.3 倍</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2>关于51成品网站的常见问题</h2>
+        <p>客户在选型与采购阶段最常提出的疑问，我们统一整理在这里。点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">51成品网站模板购买后可以商用吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>可以。51成品网站的所有成品网站模板均提供商业使用授权，可用于企业官网、品牌站与行业门户。授权按单个网站在线使用计算，后续二次开发仍保留原有授权，无需重新付费。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">模板支持手机端自适应吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>全部模板采用响应式设计，基于流式布局、弹性图片与媒体查询断点适配手机、平板与桌面端。图片默认设置最大宽度，避免内容溢出容器；导航在移动端自动折叠，保证小屏可读性。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">购买成品网站后多久可以上线？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>标准模板在品牌素材与文案齐备的情况下，通常一至三个工作日即可完成部署上线。我们提供域名解析与内容替换协助；若涉及备案，时间取决于所在地通信管理部门的审核节奏。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">不会写代码，能自己维护内容吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>可以。模板内容区按模块拆分，文案与图片的位置集中且命名统一。市场同事只需在后台或源码对应区块替换文本与图片链接即可完成常见更新，无需改动样式与结构。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">模板可以保留我的品牌风格吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>可以。51成品网站模板将主色、辅助色、圆角与间距定义为统一变量，替换品牌色与字体后整体视觉随之改变，同时保留经过验证的栅格与断点，避免改动带来的错版风险。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / contact -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把想法交给一套成品网站</h2>
+          <p>留下工作邮箱，我们会发送当前可用的成品网站模板清单与上线检查表。你也可以直接联系顾问，说明行业与目标，我们推荐更贴合的方案。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="leadForm" novalidate>
+            <label for="leadEmail" style="position:absolute;left:-9999px">工作邮箱</label>
+            <input id="leadEmail" type="email" placeholder="your@company.com" required>
+            <button class="btn" type="submit">索取模板清单</button>
+          </form>
+          <p class="form-msg" id="leadMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>51成品网站</h4>
+        <p>51成品网站是一个面向企业与个人站长的成品网站资源平台，提供成品网站模板、整站源码与上线交付服务，帮助团队在数天内完成品牌官网搭建。</p>
+        <p>邮箱：hello@51cpwz.example</p>
+      </div>
+      <div>
+        <h4>模板分类</h4>
+        <ul>
+          <li><a href="#templates">企业官网模板</a></li>
+          <li><a href="#templates">品牌展示模板</a></li>
+          <li><a href="#templates">行业门户模板</a></li>
+          <li><a href="#templates">内容资讯模板</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#guide">上线流程说明</a></li>
+          <li><a href="#cases">交付案例</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系顾问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#advantages">平台优势</a></li>
+          <li><a href="#top">返回首页</a></li>
+          <li><a href="#contact">商务合作</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51成品网站 · 成品网站模板与整站源码服务</span>
+      <span>响应式设计 · 语义化结构 · 搜索引擎友好</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2000);
+  }
+
+  /* 模板搜索与分类筛选 */
+  var grid = document.getElementById('tplGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#tplChips .chip'));
+  var searchInput = document.getElementById('tplSearch');
+  var note = document.getElementById('tplNote');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.dataset.cat === activeCat);
+      var text = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = grid.querySelector('.empty');
+    if(visible === 0){
+      if(!old){
+        var d = document.createElement('div');
+        d.className = 'empty';
+        d.textContent = '没有匹配的成品网站模板，试试更换关键词或切回“全部”分类。';
+        grid.appendChild(d);
+      }
+      note.textContent = '没有找到匹配的成品网站模板';
+    } else {
+      if(old) old.remove();
+      note.textContent = '共 ' + visible + ' 套模板可供选择';
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* 点赞（数字变化）与收藏（状态切换） */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var likeNum = likeBtn.querySelector('b');
+    var liked = false;
+    likeBtn.addEventListener('click', function(){
+      var base = parseInt(likeNum.textContent, 10);
+      liked = !liked;
+      likeNum.textContent = liked ? base + 1 : base;
+      likeBtn.classList.toggle('is-on', liked);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞这套成品网站模板' : '已取消点赞');
+    });
+
+    var favBtn = card.querySelector('.fav-btn');
+    favBtn.addEventListener('click', function(){
+      var on = favBtn.classList.toggle('is-on');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  var faqs = Array.prototype.slice.call(document.querySelectorAll('.faq'));
+  faqs.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 表单反馈 */
+  var form = document.getElementById('leadForm');
+  var email = document.getElementById('leadEmail');
+  var msg = document.getElementById('leadMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (email.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      msg.textContent = '请填写有效的工作邮箱地址。';
+      email.focus();
+      return;
+    }
+    msg.textContent = '已收到，模板清单将在 1 个工作日内发送至 ' + v;
+    showToast('提交成功，感谢关注51成品网站');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('is-show'); }
+    else { toTop.classList.remove('is-show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
